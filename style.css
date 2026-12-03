@@ -6,6 +6,16 @@ ul {
     color: white;
     background-color: orangered;
 }
+form {
+    background-color: orangered;
+     border-style: solid;
+    border-radius: 1em;
+    border-color: orangered;
+    padding: 3px;
+}
+label {
+    color: white;
+}
 .header-button:hover {
     background-color: red;
 }
@@ -107,4 +117,9 @@ h1 {
 }
 @media (max-width: 600px) {
     .column {width: 100%; display: flex;}
+}
+textarea {
+    resize: none;
+    font-family: "Noto Sans", sans-serif;
+    font-size: 1em;
 }
