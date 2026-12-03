@@ -123,3 +123,11 @@ textarea {
     font-family: "Noto Sans", sans-serif;
     font-size: 1em;
 }
+input[type=submit] {
+    font-family: "Noto Sans", sans-serif;
+    font-size: 1em;
+    background-color: white;
+    border-color: orangered;
+    border: none;
+    border-radius: 2px;
+}

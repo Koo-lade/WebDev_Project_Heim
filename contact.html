@@ -18,13 +18,13 @@
     <hr>
 <h1>Contact Us!</h1>
 
-<form>
+<form name="feedbackform" onsubmit="valform()">
     <label for="fname">First Name:</label><br>
     <input class="searchbar" type="text" id="fname" name="fname"><br>
     <label for="lname">Last Name:</label><br>
     <input class="searchbar" type="text" id="lname" name="lname"><br>
     <label for="email">Your Email:</label><br>
-    <input class="searchbar" type="email" id="email" name="email"><br>
+    <input class="searchbar" type="email" id="email" name="email" required><br>
     <label for="reason">Reason for Inquiry:</label><br>
     <select class="searchbar" name="Reason" id="Reason">
         <option value="general">General</option>
@@ -32,7 +32,8 @@
         <option value="Techsup">Technical Support</option>
     </select><br>
     <label for="feedback">Tell us here!</label><br>
-    <textarea id="feedback" name="feedback" placeholder="Have your say!" rows="6" cols="40"></textarea>
+    <textarea id="feedback" name="feedback" placeholder="Have your say!" rows="6" cols="40"></textarea><br>
+    <input id="submit" type="submit">
 </form>
 
 <footer><hr>&copy; Wheels On Fire LTD 2026</footer>
